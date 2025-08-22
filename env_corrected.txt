@@ -1,0 +1,22 @@
+# Perplexity API Configuration
+API_KEY=your_perplexity_api_key_here
+
+# Perplexity Spaces IDs (реальные ID из логов)
+PHARMACOLOGY_SPACE=klinicheskaia-farmakologiia-xqAz.EcPRVal_a8SA6mzJw
+DIAGNOSTICS_SPACE=your_diagnostics_space_id
+THERAPY_SPACE=infuzionnaia-terapiia-ywUdaKT6RPS.Tn0tuq1k6g
+ICU_SPACE=orit-JCh1vARCT5iUTpe1wJOo_A
+INFECTIOUS_SPACE=your_infectious_space_id
+DENTISTRY_SPACE=your_dentistry_space_id
+NUTRITION_SPACE=your_nutrition_space_id
+ULTRASOUND_SPACE=your_ultrasound_space_id
+CONSILIUM_SPACE=your_consilium_space_id
+
+# API Configuration
+PERPLEXITY_BASE_URL=https://api.perplexity.ai/chat/completions
+MODEL=sonar-pro
+
+# System Configuration
+DEBUG=false
+LOG_LEVEL=INFO
+TIMEOUT=30
